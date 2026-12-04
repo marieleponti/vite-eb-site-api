@@ -13,7 +13,7 @@
       <p class="text-grey-darken-1 mb-4">
         We couldn't find the research piece you're looking for.
       </p>
-      <v-btn color="#002d62" variant="flat" to="/research">
+      <v-btn color="#002d62" variant="flat" to="/featured-research">
         Browse all research
       </v-btn>
     </v-container>
@@ -67,7 +67,7 @@
           <p class="mb-2">
             This research is restricted to EB team and community members.
           </p>
-          <v-btn size="small" color="#002d62" variant="flat" to="/login">
+          <v-btn size="small" color="#002d62" variant="flat" to="/ebcommunity">
             Log in to view
           </v-btn>
         </v-alert>

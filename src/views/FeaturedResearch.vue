@@ -84,7 +84,7 @@
 
       <!-- Estado Vacío -->
       <v-alert v-else type="info" variant="tonal" class="text-grey-darken-3">
-        {{ $t('featuredResearch.noResultsFound') }} <a href="/research" class="text-success font-weight-bold">{{ $t('featuredResearch.browseAll') }}</a>.
+        {{ $t('featuredResearch.noResultsFound') }} <a href="/featured-research" class="text-success font-weight-bold">{{ $t('featuredResearch.browseAll') }}</a>.
       </v-alert>
     </v-container>
 
