@@ -41,7 +41,7 @@ export const minibriefResearch = [
     slug: 'human-impacts-brief',
     title: 'Human Impacts',
     permalink: '/research/human-impacts-brief',
-    featuredImage: 'https://www.everywhereborder.org/wp-content/uploads/2025/02/colombia-1.jpg',
+    featuredImage: 'https://admin.everywhereborder.org/wp-content/uploads/2025/02/colombia-1.jpg',
     excerpt: 'The cost of state deterrence policies on migrant populations.',
     content: humanImpactsContent,
     author: 'Laura Bingham',
